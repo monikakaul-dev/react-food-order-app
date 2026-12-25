@@ -20,7 +20,7 @@ export default function Checkout() {
   const userProgressCtx = useContext(UserProgressContext);
 
   const { data, error, sendRequest, clearData } = useHttp(
-    "http://localhost:3000/orders",
+    "https://food-order-backend-ssg5.onrender.com/orders",
     requestConfig,
   );
 
@@ -52,7 +52,10 @@ export default function Checkout() {
     );
   }
 
-  const [formState, formAction, isSending] = useActionState(checkoutAction, null)
+  const [formState, formAction, isSending] = useActionState(
+    checkoutAction,
+    null,
+  );
 
   let actions = (
     <>
