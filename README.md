@@ -1,16 +1,38 @@
-# React + Vite
+# Food Order App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A food ordering application built using **React, Vite, Node.js and Express.js**.
 
-Currently, two official plugins are available:
+## Features
+- Browse available meals
+- Add meals to cart
+- Update cart quantities
+- Checkout and place orders
+- Backend API for meals and orders
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React
+- Vite
+- JavaScript
+- Node.js
+- Express.js
+- CSS
 
-## React Compiler
+## Project Structure
+- `src/` – React frontend
+- `backend/` – Node.js and Express backend
+- `backend/data/` – Meals and orders JSON data
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run Locally
 
-## Expanding the ESLint configuration
+### Frontend
+npm install
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+### Backend
+cd backend
+npm install
+npm start
+
+
+The frontend and backend need to run separately during local development.
