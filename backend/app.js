@@ -6,7 +6,7 @@ import express from "express";
 const app = express();
 
 app.use(bodyParser.json());
-app.use(express.static("public"));
+app.use("/images", express.static(new URL("./public/images", import.meta.url).pathname));
 
 app.use((req, res, next) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
